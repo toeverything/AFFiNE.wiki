@@ -1,0 +1,1 @@
+* https://github.com/toeverything/AFFiNE/wiki/Affine-0715-V0.0.1-alpha.0.1.1-Release-Notes
