@@ -4,7 +4,7 @@ Thank you very much for your attention to Affine ！
 
 Some exciting changes in Affine are as follows:
 
-New Features: V0.2.0（July 20, 2022）
+### New Features: V0.2.0（July 20, 2022）
  * Group
    * Quick insert: type "---" and press space;
    * Merge/Split：
@@ -35,7 +35,8 @@ New Features: V0.2.0（July 20, 2022）
    * Add multiple templates;
    * Enable block dragging
 
-Bug Fixes
+### Bug Fixes
+
 In our continued effort to make Affine the most reliable workOS platform, fixing bugs is always our main concern. <br>Here's our work in last few days:
 
 * Fixed: Wrong icons for Bulleted list and Numbered list;
