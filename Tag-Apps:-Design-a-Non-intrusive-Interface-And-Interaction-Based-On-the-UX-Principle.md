@@ -1,6 +1,6 @@
 ![](https://cdn.sanity.io/images/2ki4gve4/production/82bd9950cd48feb68be6d5d035366ed2a60853b0-4267x2401.jpg?w=3840&q=75&fit=clip&auto=format)
 
-### 1. Non-intrusive design and the lessons learned from Apple
+## 1. Non-intrusive design and the lessons learned from Apple
 [CODEPEN](https://codepen.io/xell/pen/rNdxOWe)
 
 ![Microsoft Re-Designs the iPod Packaging - YouTube](https://cdn.sanity.io/images/2ki4gve4/production/02534fe69fa6ec56f75d959b9a7e9fcb6e57fe86-1992x1386.png?fit=max&auto=format)
