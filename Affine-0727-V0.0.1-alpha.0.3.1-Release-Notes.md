@@ -1,4 +1,4 @@
-https://cdn.sanity.io/images/2ki4gve4/production/ed782e16f710458030b9265c45005c4a5b592217-8000x4501.jpg?w=3840&q=75&fit=clip&auto=format
+![](https://cdn.sanity.io/images/2ki4gve4/production/ed782e16f710458030b9265c45005c4a5b592217-8000x4501.jpg?w=3840&q=75&fit=clip&auto=format)
 
 Thank you very much for your attention to Affine! Some exciting changes in Affine are as follows:
 
