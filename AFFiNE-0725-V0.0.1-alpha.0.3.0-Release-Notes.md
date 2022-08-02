@@ -6,7 +6,7 @@ Thank you very much for your attention to AFFiNE! Some exciting changes in AFFiN
 **Doc:**
 
 * Adjust the website logo style and add click events to the logo;
-* Affine the top toolbar update page icon;
+* Page icon of toolbar is updated;
 * The account button replaces the original history button;
 * Optimize the style of the edit box when it is selected;
 * Editor block drag-and-drop layout feature is online in page mode.
