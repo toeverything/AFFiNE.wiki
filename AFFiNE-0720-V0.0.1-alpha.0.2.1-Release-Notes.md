@@ -1,11 +1,11 @@
 ![](https://cdn.sanity.io/images/2ki4gve4/production/242d47a2d33c84a02f97bb73cef762653ee70826-8000x4501.jpg?w=3840&q=75&fit=clip&auto=format)
 
-Thank you very much for your attention to Affine! Some exciting changes in Affine are as follows:
+Thank you very much for your attention to AFFiNE! Some exciting changes in AFFiNE are as follows:
 
 ### Bug Fixes
-In our continued effort to make Affine the most reliable workOS platform, fixing bugs is always our main concern. Here's our work in the last few days:
+In our continued effort to make AFFiNE the most reliable workOS platform, fixing bugs is always our main concern. Here's our work in the last few days:
 
-* Fixed: Affine Kanban will appear with the tag of ‘no started’ when dragging and dropping;
+* Fixed: AFFiNE Kanban will appear with the tag of ‘no started’ when dragging and dropping;
 * Fixed: Insert links that appear in text repetitively;
 * Fixed: The content of copy and paste into the editor have ‘&nbsp’ sometimes;
 * Fixed: Current page shows deleted text after deleted it;
@@ -29,14 +29,14 @@ In our continued effort to make Affine the most reliable workOS platform, fixing
 
 ### Improvement
 
-In our continued effort to make Affine the most reliable workOS platform, optimizing user experience is always our main concern. Here's our work in the last few days:
+In our continued effort to make AFFiNE the most reliable workOS platform, optimizing user experience is always our main concern. Here's our work in the last few days:
 
 * Improvement: The group bar is easy to be focused on by other components and challenging to be clicked;
 * Improvement: The selection effect of the ImageBlock and EmbedlinkBlock to be uploaded has been optimized;
 * Improvement: Optimize and improve the unordered list;
 * Improvement: Optimize and improve the jittering experience after a picture click.
 
-Affine is currently in the early alpha stage with limited access, and public early access will be available in the autumn of 2022.
+AFFiNE is currently in the early alpha stage with limited access, and public early access will be available in the autumn of 2022.
 
 We welcome every user to offer feedback and suggestions; please feel free to contact us on:
 
@@ -46,4 +46,4 @@ We welcome every user to offer feedback and suggestions; please feel free to con
 * Twitter: https://twitter.com/AffineOfficial
 * Medium：https://medium.com/@affineworkos
 
-Hope you have a nice time with Affine!
+Hope you have a nice time with AFFiNE!
