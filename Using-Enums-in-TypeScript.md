@@ -17,225 +17,71 @@ The value and type of an enum are one and the same, and the type of an enum memb
 
 You can see that Day and NextDay are compiled into JavaScript with exactly the same structure ([link](https://www.typescriptlang.org/play?#code/PQKgBIWeaHxygIRoGiqF+Ew9GaHVtQRumHnE6geBTCYAUAKYB2ArgLZgAiAhgJ5gDeBYbYAsgPYkAmDAGlbsAKmSIBnfvSHswAdSK8Sk6UIC+AbgIEAxjwkAXMBR7SAXDQZgAvFfoA6bnwaawwYGAButADYBLXj0DY0MACzIpBks6RzFVaztYh3io+jcPbz9AnQJQSFg4QFBlQGoVQD109CwoXHxicioAOSIAD0NY5mE2ZzVOsFSeuUVlBMYkhgchlTSBd08KzBwCLR19EiMwFVbu6LAm1va7Pbbx7fTZrICg1fXNwxEItMsj5P7E3ZbjuPE0jM9-Eh8l2Ca2Mt0mIyeH2S4LStne+3GMOkvzA-0BgSAA)).
 
-`var Day;
-(function (Day) {
-  Day[Day["Monday"] = 0] = "Monday";
-  Day[Day["Tuesday"] = 1] = "Tuesday";
-  Day[Day["Wednesday"] = 2] = "Wednesday";
-})(Day || (Day = {}));
-
-var NextDay;
-(function (NextDay) {
-  NextDay[NextDay["Monday"] = 0] = "Monday";
-  NextDay[NextDay["Tuesday"] = 1] = "Tuesday";
-  NextDay[NextDay["Wednesday"] = 2] = "Wednesday";
-})(NextDay || (NextDay = {}));`
+<img width="642" alt="image" src="https://user-images.githubusercontent.com/63830919/182418726-50db3a0a-7f11-4f71-afc5-89f7fb4607a4.png">
 
 ### Fundamentals of Enums
 Firstly in JavaScript, we generally tend to use objects for defining constant configurations. But in TypeScript, defining these constants with enums can be more terse and expressive.
 
-`/* JS: Constants Config */
-const SERVICE_STATUS = {
-  SUCCESS: 200,
-  NOT_FOUND: 404,
-  UNKONW_ERROR: 500,
-};
-
-/* TS: Enum Config */
-enum SERVICE_STATUS {
-  SUCCESS = 200,
-  NOT_FOUND = 404,
-  UNKONW_ERROR = 500,
-};`
+<img width="646" alt="image" src="https://user-images.githubusercontent.com/63830919/182418805-3b1d35fd-02ce-40a6-9865-fea9bd4c0c9b.png">
 
 Then, different definitions of enums leads to different behaviors and different compiled JavaScript output.
 
 For example, here is an enum definition ([link](https://www.typescriptlang.org/play?#code/KYOwrgtgBAIghgTygbwFBQ1AsgexAE0SgF4oByCPQhMgGnUwBUxgBnak8gFxfcToYYA6sHwg2HUmQDuo8Xxr0AvgG5UqAMZ5WXKNQBcsIqXgIAdLgKIVQA)).
 
-`enum Day {
-  Monday = 'monday',
-  Tuesday = 'tuesday',
-  Wednesday = 'wednesday',
-};
-
-const day: Day = Day.Monday;`
+<img width="643" alt="image" src="https://user-images.githubusercontent.com/63830919/182418884-d5fb03b5-d9de-412d-9634-d27234df3436.png">
 
 Its corresponding JavaScript compiled output looks like this.
 
-`var Day;
-(function (Day) {
-  Day["Monday"] = "monday";
-  Day["Tuesday"] = "tuesday";
-  Day["Wednesday"] = "wednesday";
-})(Day || (Day = {}));
-
-const day = Day.Monday;`
+<img width="646" alt="image" src="https://user-images.githubusercontent.com/63830919/182418966-d6c4a0a0-fdf6-4b72-93f0-42c17484ac96.png">
 
 So we can see in JavaScript, enums are converted to objects, and two-way mappings are added inside the objects, which undoubtedly increases size of the bundle.
 
 As a comparison, we can take a look at the result of using theconst enum definition ([link](https://www.typescriptlang.org/play?#code/MYewdgzgLgBApmArgWxgEQIYE8YG8BQMRMAsuACbYwC8MA5MhdnQDSHEAqicElOtdKN17M2xGAHU45MDz416Ad2myRWVvgC+Abnz5QkWHwBc6KrUxYAdGTB9tQA)).
 
-`const enum Day {
-  Monday = 'monday',
-  Tuesday = 'tuesday',
-  Wednesday = 'wednesday',
-};
-
-const day: Day = Day.Monday;`
+<img width="648" alt="image" src="https://user-images.githubusercontent.com/63830919/182419039-5bd581ff-51a8-4567-88b3-2a7f3897ea25.png">
 
 When the above code is compiled into JavaScript in strict mode, the constant enum definition is removed and its members are replaced with corresponding inlined values.
 
-`"use strict";
-
-const day = "monday" /* Day.Monday */;`
+<img width="644" alt="image" src="https://user-images.githubusercontent.com/63830919/182419117-995dbcda-df18-4037-bf0b-26aadde6f691.png">
 
 So it’s clear that enums defined by const enum in TypeScript are more likely to be used as values (inferred from the compiled JavaScript results). Whereas enums defined with enum can be used as both values and types.
 
 Last thing to note is that two enums cannot be assigned to each other, even if their members are identical ([link](https://www.typescriptlang.org/play?#code/KYOwrgtgBAIghgTygbwFBQ1AsgexAE0QBp1MAVMYAZ0IRMygHVh8RraSBfAblVVEhQAcsAAeAF3hI0DXAWKkMFdgobNWKuqh58AxniriotAFyxEUALzmEAOjm1uUAPTOoANzgAbAJb4ogLwbgHB7wcF6BkZsEg6IZlL2eLRWwmKSiAnyCE6uUD4gnr7+AYC0eyUlqPoghlBR4so0sSkS8fVJ1iLN6a2I2W4FfoEhQ0A)).
 
-`enum Day {
-  Monday,
-  Tuesday,
-  Wednesday,
-};
-
-enum NextDay {
-  Monday,
-  Tuesday,
-  Wednesday,
-};
-
-const day: Day = Day.Monday; // valid 😎
-
-const nextMonday: Day.Monday = NextDay.Monday; // invalid 😭
-const nextTuesday: NextDay.Tuesday = NextDay.Tuesday; // valid 😎`
+<img width="643" alt="image" src="https://user-images.githubusercontent.com/63830919/182419199-432169ca-8074-4c31-b924-899500daee8c.png">
 
 ### Caveats
 Using enums as types can lead to some confusing behavior.
 
 Firstly, in the world of [structural typing](https://en.wikipedia.org/wiki/Structural_type_system), enums sticks to [nominal typing](https://en.wikipedia.org/wiki/Nominal_type_system). This means that even if one value is valid and compatible, it can’t be passed to a function or object that requires a string enum ([link](https://www.typescriptlang.org/play?#code/KYOwrgtgBAIglgJ2AYwC5wPYigbwFBRQCqADlALxQDkYJVANAbBgO7aVUAmrIDTAMsABmqCtQA2w1H0IAlOAHMAFqI4JFKvgF88eTinEBDJFCFgQaTNnEYF8JJawAKTohTosALlhvHIAJTeAG4YcJwA3Lo2dr4eIE40dP7hUAD0qVBwIEGG4mFQgHwbgCi7xaUl5VG29u5WTtV+AHSkyWkZOXmcQA)).
 
-`enum Direction {
-  Up = 'up',
-  Down = 'down',
-  Left = 'left',
-  Right = 'right',
-}
-
-declare function logDirection(direction: Direction): void;
-
-logDirection('up'); // invalid 🤔
-
-logDirection(Direction.Up); // valid`
+<img width="643" alt="image" src="https://user-images.githubusercontent.com/63830919/182419256-7701d2a3-295d-4c79-9985-8369ca3db079.png">
 
 What if we replace it with a JavaScript constant object ([link](https://www.typescriptlang.org/play?#code/MYewdgzgLgBAIgSwE4FNhQeGBeGBvAKBhgFUAHALhgHIBXM6gGiPhAHcwrqATdsJlgBkUAMyhcANqKgDiAJQQBzABbiaSJaoEBfGAEMIMUJCgBuAgSgBPMihgA1PRNooA8iIA8AFQB8OGF4A2gDWKFYgIgEAuuYE3GgSeqgwIrRg6JhgMBIgioioGeAAFNzIaBjgVI7Obp7WthHwZYVgPgCUVABuIAjcsTl5zRVgRXQMbaYwAPRTMJ1OvTCAvBuAIHur62ubFgP55ZlFuy0AdOQT07PzEr1AAA))?
 
-`const Direction = {
-  Up: 'up',
-  Down: 'down',
-  Left: 'left',
-  Right: 'right',
-} as const;
-
-type ValueOf<T> = T[keyof T];
-
-declare function logDirection(direction: ValueOf<typeof Direction>): void;
-
-logDirection('up'); // valid 😄
-
-logDirection(Direction.Up); // valid`
+<img width="653" alt="image" src="https://user-images.githubusercontent.com/63830919/182419348-d2db360d-025f-47ce-8a82-8e63856e5de0.png">
 
 If the value of one enum member is a numeric literal, then the type of that enum will be widen to number ([link](https://www.typescriptlang.org/play?ssl=11&ssc=36&pln=1&pc=1#code/KYOwrgtgBAygogJQGoEkDCcD6MAqBBHAVRigG8AoKWQtDGEgXigCYAGVgGkqgDkB5HJgBifQjwAiUJgBZW0rlTEBpPjwDqmRAj4IpUAKzsuAXwDc5cgGMA9iADOAFygBzYA7TWAJsD0AKG94AXLCIqBjY+EQwAJRSAHxQAcDm5K7uXsC+bKzRplAA9PlQAG4AhgA2AJaeFmke3r4AjMwAzLkFRWVVnlCAvBuATHsDQ4MjQA)).
 
-`enum SERVICE_STATUS {
-  SUCCESS = 200,
-  NOT_FOUND = 404,
-  UNKONW_ERROR = 500,
-};
-
-const getCode = (code: SERVICE_STATUS) => code;
-
-getCode(200); // valid
-
-getCode(123); // valid 😲`
+<img width="645" alt="image" src="https://user-images.githubusercontent.com/63830919/182419423-9882d7c7-c392-4f82-b7ef-9ad15e0bbe1b.png">
 
 What if we replace it with a JavaScript constant object ([link](https://www.typescriptlang.org/play?#code/MYewdgzgLgBAygUQEoDUCSBhBB9OAVAQTwFU4YBeGAbwCgZ75iMs44AuGAJgAZuAaOgwByAeTzYAYiOJCAIhwAs3BQIYwZAaRFCA6tmRIRSDgFZefGDQC+MAIYQYoSFADcNGlACeABwCmMFFsAGwBXXxEAMwAePAA+Chg8AG0Aa19PEAjEgF0XSxonaBgAc18oDBAAE39KAApQao5A0PDorz9M+GR0LFxCEjhYgEoKeIbfN1Lyqt9anm4hvIB6JZgAN2CAS0r3KYrq2oBGTgBmRZgVmE2wDaDtmEBeDcAQPefXl-egA))?
 
-`const SERVICE_STATUS = {
-  SUCCESS: 200,
-  NOT_FOUND: 404,
-  UNKONW_ERROR: 500, 
-} as const;
-
-type ValueOf<T> = T[keyof T]; 
-
-const getCode = (code: ValueOf<typeof SERVICE_STATUS>) => code;
-getCode(200); // valid
-
-getCode(123); // invalid 😄`
+<img width="647" alt="image" src="https://user-images.githubusercontent.com/63830919/182419472-7c420e0d-bd1f-420d-aa11-12ad88aac2b8.png">
 
 Heterogeneous enums (enum whose member types are different) can lead to weird behavior ([link](https://www.typescriptlang.org/play?#code/KYOwrgtgBAIglgJ2AYwC5wPYigbwFBRQCqADgDQGwYDuIFhAMsAGar1QBKcA5gBapQAvFADkCHvxEUAvgG48eZFgDOAgDYZu8JGkzZhACgAmiFOiwAuWKd1YAlEIB8UEzvMh5eDVpvuD2sz0AOlI7WSgAegioADcAQzU4Iy9NANsQf19grj5UMMjo+MTk7zS-MQlUEXyoqDgQIqSoQF4NwDo9to72rpSfNz0DAEYABiGawoSm5sBGPenZmfmgA)).
 
-`enum Direction {
-  Up,
-  Down,
-  Left,
-  Right = 'right',
-};
-
-const logDirection = (direction: Direction) => direction;
-
-logDirection(Direction.Up); // valid
-logDirection(Direction.Right); // valid
-logDirection('right'); // invalid 😮
-logDirection(100); // valid 😱`
+<img width="645" alt="image" src="https://user-images.githubusercontent.com/63830919/182419517-c8f4209e-767b-4e1c-861f-eacab8c25df4.png">
 
 What if we replace it with a JavaScript constant object ([link](https://www.typescriptlang.org/play?#code/MYewdgzgLgBAIgSwE4FNhQeGBeGBvAKBhgFUAHALhgAYAaI+EAdzCoEZ7iAZFAMyioAmTjABKCAOYALATADkSSTLn0AvjACGEGKEhQA3AQJQAnmRQwAahoA2AVxQB5XgB4AKgD4cMNwG0A1igmILw+ALr6MEa60DA2IBKIqOiYYN4AFAAmyGgY4FTW9k6upuYh8Dkp4B4AlDhe2cl5YIYE8YmVzelJuakAdOQ1kQD0wzAAbrYImW0JPVVg3Z394tJQQzCjE1Mz7fNdCkpQchtbkzbTVAC2KCiwKAAe5ugazdqAvBuAcHtfP99-sx0mql0mxqNRTmMEGBzpcYDc7jBHs8oK9Uh9AIx770x2KxWKAA))?
 
-`const Direction = {
-  Up: 0,
-  Down: 1,
-  Left: 2,
-  Right: 'right',
-} as const;
-
-type ValueOf<T> = T[keyof T]; 
-
-const logDirection = (direction: ValueOf<typeof Direction>) => direction;
-
-logDirection(Direction.Up); // valid
-logDirection(Direction.Right); // valid
-logDirection('right'); // valid 😎
-logDirection(100); // invalid 😱`
+<img width="648" alt="image" src="https://user-images.githubusercontent.com/63830919/182419670-1d3eb31d-b69a-4177-a455-d2651183da19.png">
 
 Then, enums used in TypeScript can’t be [tree shaked](https://medium.com/@netxm/what-is-tree-shaking-de7c6be5cadd) when compiled into JavaScript, because it’s [compiled into IIFE](https://stackoverflow.com/questions/68720866/why-does-webpack-5-include-my-unused-typescript-enum-exports-even-when-tree-sha).
 
 To be clear, enums can be used to define some constants with names. But if the constants are required to be objects (e.g. complex configuration items), enums are obviously not sufficient to handle them ([link](https://www.typescriptlang.org/play?ssl=23&ssc=1&pln=1&pc=1#code/PQKgBIScaPF6gjkYmEphMAUAYwPYDsDOAXMAwugDbECGuAllmALxgDeyYLYAggMoEBcjzrAgNYBTAJ68A5JwISANPwEsAbmWIBXYbwCM8gQF9drACIBRLryaLWI8WAmmuchYpXrNYAEyGWB5HrBk2GAYOLgA3MjIoGCAWdqAknKA3j6A0eqIKLiiAA7CYABqqhoA8gBmADwAKgB8dGBlANo26EU1ALoRUeCAOvKAXHKAsomAdv6AnhmA-vKAFK6pyOlZhCTkVDT0eW7FJZPCjdOkFNSYFW0heMEzW1gFGXM4vESb57XN1QUARgBWwqi4AHSuGtgAFFez2wAlG1ot1ABt5gBLowA8CqNxqsNgCsIsNNUfsjhMtVut-scdoDahIvsIJK1Ivt8Kg1AAnKnCTC4dGXI7ndHVHHnd7ST75YRhIA)).
 
-`/* sorting rules */
-const Collation = {
-  ASC: {
-    key: 'ASC',
-    value: 1,
-  },
-  DESC: {
-    key: 'DESC',
-    value: 2,
-  },
-} as const;
-
-/* define types */
-type ValueOf<T> = T[keyof T];
-
-/* use it as configurations */
-type Collation = ValueOf<typeof Collation>;
-
-const collationOptions: Collation[] = Object.values(Collation);
-
-/* use it as default values */
-type CollationValue = (ValueOf<typeof Collation>)['value'];
-
-const currentValue: CollationValue = Collation.ASC.value;`
+<img width="647" alt="image" src="https://user-images.githubusercontent.com/63830919/182419760-dad24dad-91cb-4458-a1fe-919d68fab724.png">
 
 ### Takeaways
 TypeScript has many advantages over JavaScript:
