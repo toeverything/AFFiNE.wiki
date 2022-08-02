@@ -1,9 +1,9 @@
 ![](https://cdn.sanity.io/images/2ki4gve4/production/ed782e16f710458030b9265c45005c4a5b592217-8000x4501.jpg?w=3840&q=75&fit=clip&auto=format)
 
-Thank you very much for your attention to Affine! Some exciting changes in Affine are as follows:
+Thank you very much for your attention to AFFiNE! Some exciting changes in AFFiNE are as follows:
 
 ### Bug Fixes
-In our continued effort to make Affine the most reliable workOS platform, fixing bugs is always our main concern. Here's our work in the last few days:
+In our continued effort to make AFFiNE the most reliable workOS platform, fixing bugs is always our main concern. Here's our work in the last few days:
 
 * Fixed: Doc view and board view toggle button update;
 * Fixed: Block group's to-do list borders disappear;
@@ -25,7 +25,7 @@ In our continued effort to make Affine the most reliable workOS platform, fixing
 * Fixed: The position of tags overflows the card border in Kanban view;
 * Fixed: Under Kanban view, deleting tags will report an error.
 
-Affine is currently in the early alpha stage with limited access, and public early access will be available in the autumn of 2022.
+AFFiNE is currently in the early alpha stage with limited access, and public early access will be available in the autumn of 2022.
 
 We welcome every user to offer feedback and suggestions. Please feel free to contact us on:
 
@@ -35,4 +35,4 @@ We welcome every user to offer feedback and suggestions. Please feel free to con
 * Twitter: https://twitter.com/AffineOfficial
 * Medium：https://medium.com/@affineworkos
 
-Hope you have a nice time with Affine !
+Hope you have a nice time with AFFiNE!
