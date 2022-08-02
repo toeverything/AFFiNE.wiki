@@ -13,27 +13,7 @@ The value and type of an enum are one and the same, and the type of an enum memb
 * When all enum members are literal enum values, all of these members are both values and types.
 * If there are non-literal members in the enum, then all members of that enum can only be used as values.
 
-`/* enum members are all literal values */
-enum Day {
-  Monday,
-  Tuesday,
-  Wednesday,
-};
-
-const monday: Day = Day.Monday; // valid 😎
-const thusday: Day.Tuesday = Day.Tuesday; // valid 😎
-
-
-/* enum members contain non-literal enum values */
-enum NextDay {
-  Monday,
-  Tuesday,
-  Wednesday = Day.Wednesday, /* non-literal enum values */
-};
-
-const nextMonday: NextDay = NextDay.Monday; // valid 😎
-const nextThusday: NextDay.Tuesday = NextDay.Tuesday; // invalid 😓
-const nextWednesday: NextDay.Wednesday = NextDay.Wednesday; // invalid 😓`
+<img width="645" alt="image" src="https://user-images.githubusercontent.com/63830919/182418319-7e81722e-8de0-4064-ac8f-b62e0aedec38.png">
 
 You can see that Day and NextDay are compiled into JavaScript with exactly the same structure ([link](https://www.typescriptlang.org/play?#code/PQKgBIWeaHxygIRoGiqF+Ew9GaHVtQRumHnE6geBTCYAUAKYB2ArgLZgAiAhgJ5gDeBYbYAsgPYkAmDAGlbsAKmSIBnfvSHswAdSK8Sk6UIC+AbgIEAxjwkAXMBR7SAXDQZgAvFfoA6bnwaawwYGAButADYBLXj0DY0MACzIpBks6RzFVaztYh3io+jcPbz9AnQJQSFg4QFBlQGoVQD109CwoXHxicioAOSIAD0NY5mE2ZzVOsFSeuUVlBMYkhgchlTSBd08KzBwCLR19EiMwFVbu6LAm1va7Pbbx7fTZrICg1fXNwxEItMsj5P7E3ZbjuPE0jM9-Eh8l2Ca2Mt0mIyeH2S4LStne+3GMOkvzA-0BgSAA)).
 
