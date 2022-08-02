@@ -22,5 +22,5 @@ We welcome every user to offer feedback and suggestions, please feel free to con
 Hope you have a nice time with Affine !
 
 > Reference：<br>
-> Title Picture From：https://unsplash.com/photos/4JxV3Gs42Ks_
+> Title Picture From：https://unsplash.com/photos/4JxV3Gs42Ks
 
