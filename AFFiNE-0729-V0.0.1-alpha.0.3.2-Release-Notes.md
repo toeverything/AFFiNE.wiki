@@ -1,9 +1,9 @@
 ![](https://cdn.sanity.io/images/2ki4gve4/production/cca720a49612c2070ba21a508ab1532f36162caf-8001x4501.jpg?w=3840&q=75&fit=clip&auto=format)
 
-Thank you very much for your attention to Affine! Some exciting changes in Affine are as follows:
+Thank you very much for your attention to AFFiNE! Some exciting changes in AFFiNE are as follows:
 
 ### Bug Fixes
-In our continued effort to make Affine the most reliable workOS platform, fixing bugs is always our main concern. Here's our work in the last few days:
+In our continued effort to make AFFiNE the most reliable workOS platform, fixing bugs is always our main concern. Here's our work in the last few days:
 
 * Fixed: The position of the selection created by the left mouse button in page mode is fixed when the page is scrolled;
 * Fixed: The pop-up box of the tag system in kanban view will be obscured by the card;
@@ -26,5 +26,5 @@ We welcome every user to offer feedback and suggestions. Please feel free to con
 * Twitter: https://twitter.com/AffineOfficial
 * Medium：https://medium.com/@affineworkos
 
-Hope you have a nice time with Affine !
+Hope you have a nice time with AFFiNE!
 
