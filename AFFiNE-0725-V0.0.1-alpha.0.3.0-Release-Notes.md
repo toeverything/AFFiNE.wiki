@@ -1,6 +1,6 @@
 ![](https://cdn.sanity.io/images/2ki4gve4/production/cca720a49612c2070ba21a508ab1532f36162caf-8001x4501.jpg?w=3840&q=75&fit=clip&auto=format)
 
-Thank you very much for your attention to Affine! Some exciting changes in Affine are as follows:
+Thank you very much for your attention to AFFiNE! Some exciting changes in AFFiNE are as follows:
 
 ### New Features：
 **Doc:**
@@ -31,13 +31,13 @@ Thank you very much for your attention to Affine! Some exciting changes in Affin
 * Local data synchronized with online.
 
 ### Bug Fixes
-In our continued effort to make Affine the most reliable workOS platform, fixing bugs is always our main concern. Here's our work in the last few days:
+In our continued effort to make AFFiNE the most reliable workOS platform, fixing bugs is always our main concern. Here's our work in the last few days:
 * Fixed: When pasting text in the input, that text will appear elsewhere;
 * Fixed: In the Doc mode, the top toolbar will obscure the article content;
 * Fixed: When dragging and dropping images into columns, the images are not automatically resized and positioned causing the content to be obscured;
 * Fixed: Occur a "JS Error" when deleting the YouTuBe block;
 
-Affine is currently in the early alpha stage with limited access, and public early access will be available in the autumn of 2022.
+AFFiNE is currently in the early alpha stage with limited access, and public early access will be available in the autumn of 2022.
 
 We welcome every user to offer feedback and suggestions. Please feel free to contact us on:
 * Reddit: https://www.reddit.com/r/Affine/
@@ -46,4 +46,4 @@ We welcome every user to offer feedback and suggestions. Please feel free to con
 * Twitter: https://twitter.com/AffineOfficial
 * Medium：https://medium.com/@affineworkos
 
-Hope you have a nice time with Affine !
+Hope you have a nice time with AFFiNE!
