@@ -3,7 +3,7 @@
 Thank you very much for your attention to AFFiNE! Some exciting changes in AFFiNE are as follows:
 
 ### Bug Fixes
-In our continued effort to make AFFiNE the most reliable workOS platform, fixing bugs is always our main concern. Here's our work in the last few days:
+In our continued effort to make AFFiNE the most reliable all in one knowledge base, fixing bugs is always our main concern. Here's our work in the last few days:
 
 * Fixed: When executing paste in input-component, content is rendered in the block;
 * Fixed: In the editor, a part of the content will be covered when the toolbar is active at the bottom;
