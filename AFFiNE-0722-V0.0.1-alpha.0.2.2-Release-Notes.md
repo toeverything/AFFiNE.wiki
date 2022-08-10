@@ -12,7 +12,7 @@ In our continued effort to make AFFiNE the most reliable workOS platform, fixing
 * Fixed: “Align” property isn’t persistent in Inline Menu.
 
 ### Improvement
-In our continued effort to make AFFiNE the most reliable workOS platform, optimizing user experience is always our main concern. Here's our work in the last few days:
+In our continued effort to make AFFiNE the most reliable all in one knowledge base, optimizing user experience is always our main concern. Here's our work in the last few days:
 
 * Improvement: Autofocus in the title area when a new page is created;
 * Improvement: Replace GrouyBy Setting Icon in Kanban view;
