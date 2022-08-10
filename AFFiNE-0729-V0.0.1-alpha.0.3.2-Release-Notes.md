@@ -3,7 +3,7 @@
 Thank you very much for your attention to AFFiNE! Some exciting changes in AFFiNE are as follows:
 
 ### Bug Fixes
-In our continued effort to make AFFiNE the most reliable workOS platform, fixing bugs is always our main concern. Here's our work in the last few days:
+In our continued effort to make AFFiNE the most reliable all in one knowledge base, fixing bugs is always our main concern. Here's our work in the last few days:
 
 * Fixed: The position of the selection created by the left mouse button in page mode is fixed when the page is scrolled;
 * Fixed: The pop-up box of the tag system in kanban view will be obscured by the card;
