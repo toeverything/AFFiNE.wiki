@@ -31,7 +31,7 @@ Thank you very much for your attention to AFFiNE! Some exciting changes in AFFiN
 * Local data synchronized with online.
 
 ### Bug Fixes
-In our continued effort to make AFFiNE the most reliable workOS platform, fixing bugs is always our main concern. Here's our work in the last few days:
+In our continued effort to make AFFiNE the most reliable all in one knowledge base, fixing bugs is always our main concern. Here's our work in the last few days:
 * Fixed: When pasting text in the input, that text will appear elsewhere;
 * Fixed: In the Doc mode, the top toolbar will obscure the article content;
 * Fixed: When dragging and dropping images into columns, the images are not automatically resized and positioned causing the content to be obscured;
