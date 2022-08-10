@@ -37,7 +37,7 @@ Some exciting changes in AFFiNE are as follows:
 
 ### Bug Fixes
 
-In our continued effort to make AFFiNE the most reliable workOS platform, fixing bugs is always our main concern. <br>Here's our work in last few days:
+In our continued effort to make AFFiNE the most reliable all in one knowledge base, fixing bugs is always our main concern. <br>Here's our work in last few days:
 
 * Fixed: Wrong icons for Bulleted list and Numbered list;
 * Fixed: Invalid shortcut / for Command menu;
