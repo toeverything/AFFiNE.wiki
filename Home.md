@@ -22,5 +22,5 @@ Welcome to the AFFiNE wiki!
     * [Copy and Paste with Customized Clipboard](https://github.com/toeverything/AFFiNE/wiki/Copy-and-Paste-with-Customized-Clipboard)
     * [Using Enums in TypeScript](https://github.com/toeverything/AFFiNE/wiki/Using-Enums-in-TypeScript)
 
-
-
+4. User Guide
+    * [AFFiNE Local User Guide: Keep Your Data In Your Hands](https://github.com/toeverything/AFFiNE/wiki/AFFiNE-Local-User-Guide:-Keep-Your-Data-In-Your-Hands)
