@@ -25,3 +25,6 @@ Welcome to the AFFiNE wiki!
 4. User Guide
     * [AFFiNE Local User Guide: Keep Your Data In Your Hands](https://github.com/toeverything/AFFiNE/wiki/AFFiNE-Local-User-Guide:-Keep-Your-Data-In-Your-Hands)
     * [Why you should try AFFiNE: Tag app system](https://github.com/toeverything/AFFiNE/wiki/Why-you-should-try-AFFiNE:-Tag-app-system)
+
+5. For Team
+    * [Why you should try AFFiNE (as a Notion user)](https://github.com/toeverything/AFFiNE/wiki/Why-you-should-try-AFFiNE-(as-a-Notion-user))
